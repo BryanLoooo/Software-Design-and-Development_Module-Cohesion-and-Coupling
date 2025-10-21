@@ -1,7 +1,5 @@
-## 📘 README.md
-
-````markdown
-# 🧩 Software Design and Development – Module Cohesion, Coupling & Unit Testing
+# 📘 README.md
+## 🧩 Software Design and Development – Module Cohesion, Coupling & Unit Testing
 
 This project focuses on demonstrating **modular design principles** in software engineering, emphasizing **module cohesion**, **coupling**, and **unit testing** using **JavaScript**.  
 It provides a detailed analysis of how functions interact, share data, and maintain independence, ensuring clean architecture and maintainable code.
